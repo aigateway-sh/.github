@@ -56,7 +56,7 @@ client = OpenAI(
 )
 ```
 
-Get a key at [aigateway.sh/signin](https://aigateway.sh/signin) — free tier included.
+Get a key at [aigateway.sh/signin](https://aigateway.sh/signin) — pay as you go from a $5 top-up.
 
 ## For coding agents
 
